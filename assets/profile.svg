@@ -99,9 +99,9 @@
 <text x="638.0" y="100" font-size="13" xml:space="preserve"><tspan fill="#e894a0">sapyst</tspan><tspan fill="#9a9aa2">@</tspan><tspan fill="#a6c7ee">aero</tspan><tspan fill="#9a9aa2"> ~ </tspan><tspan fill="#bad6a1">❯</tspan><tspan fill="#ececec"> fetch --goddess </tspan><tspan fill="#f0d499">eris</tspan></text>
 <path d="M710.4 122 H968.0 V375 H638.0 V122 H652.0" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/><text x="659.0" y="126.5" font-size="12" fill="#a6c7ee" font-weight="600">system</text>
 <text x="654.0" y="150" font-size="13"><tspan fill="#e894a0">user</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Sapyst</tspan></text>
-<text x="654.0" y="171" font-size="13"><tspan fill="#a6c7ee">os</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Arch Aero OS</tspan></text>
+<text x="654.0" y="171" font-size="13"><tspan fill="#a6c7ee">os</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Aero OS</tspan></text>
 <text x="654.0" y="192" font-size="13"><tspan fill="#f2b58f">wm</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Daimon</tspan></text>
-<text x="654.0" y="213" font-size="13"><tspan fill="#bad6a1">shell</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">bash</tspan></text>
+<text x="654.0" y="213" font-size="13"><tspan fill="#bad6a1">shell</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Olympus</tspan></text>
 <text x="654.0" y="234" font-size="13"><tspan fill="#c9a6eb">term</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">kitty</tspan></text>
 <text x="654.0" y="255" font-size="13"><tspan fill="#f0d499">font</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">Adwaita Mono</tspan></text>
 <text x="654.0" y="276" font-size="13"><tspan fill="#e894a0">theme</tspan><tspan x="724.0" fill="#9a9aa2">•</tspan><tspan x="742.0" fill="#ececec">terminal glass</tspan></text>

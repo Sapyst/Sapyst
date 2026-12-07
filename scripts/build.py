@@ -21,9 +21,9 @@ MONO = "'JetBrains Mono','Adwaita Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 
 FETCH = [
     ("user", "Sapyst", "rosa"),
-    ("os", "Arch Aero OS", "azul"),
+    ("os", "Aero OS", "azul"),
     ("wm", "Daimon", "pessego"),
-    ("shell", "bash", "verde"),
+    ("shell", "Olympus", "verde"),
     ("term", "kitty", "lilas"),
     ("font", "Adwaita Mono", "amarelo"),
     ("theme", "terminal glass", "rosa"),
